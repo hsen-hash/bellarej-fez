@@ -1,0 +1,106 @@
+# Reference photographs
+
+Collected as visual reference for modelling the places; no photograph is copied into the site. All from Wikimedia Commons.
+
+- [Main courtyard of Bou Inania Madrasa, Fez, Marocco.jpg](https://commons.wikimedia.org/wiki/File:Main_courtyard_of_Bou_Inania_Madrasa,_Fez,_Marocco.jpg), Petar Milošević, CC BY-SA 4.0
+- [Fez Bou Inania Madrasa (54252643280).jpg](https://commons.wikimedia.org/wiki/File:Fez_Bou_Inania_Madrasa_(54252643280).jpg), Jorge Franganillo, CC BY 2.0
+- [Fez - Bou Inania Madrasa - 20241008135901.jpg](https://commons.wikimedia.org/wiki/File:Fez_-_Bou_Inania_Madrasa_-_20241008135901.jpg), SanaaSSAF, CC BY-SA 4.0
+- [Medersa Bou Inania - Fez City.jpg](https://commons.wikimedia.org/wiki/File:Medersa_Bou_Inania_-_Fez_City.jpg), Ayman.mesa25, CC BY-SA 4.0
+- [Inside Bou Inania Madrasa.jpeg](https://commons.wikimedia.org/wiki/File:Inside_Bou_Inania_Madrasa.jpeg), Dan Lundberg, CC BY-SA 2.0
+- [Islamic Stucco decoration and calligraphy, Bou Inania Madrasa, Fez, Marocco (المدرسة البوعنانية, ⴰⵙⵉⵏⴰⵏ ⴱⵓ ⵉⵏⴰⵏⵉⵢⴰ).jpg](https://commons.wikimedia.org/wiki/File:Islamic_Stucco_decoration_and_calligraphy,_Bou_Inania_Madrasa,_Fez,_Marocco_(%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9_%D8%A7%D9%84%D8%A8%D9%88%D8%B9%D9%86%D8%A7%D9%86%D9%8A%D8%A9,_%E2%B4%B0%E2%B5%99%E2%B5%89%E2%B5%8F%E2%B4%B0%E2%B5%8F_%E2%B4%B1%E2%B5%93_%E2%B5%89%E2%B5%8F%E2%B4%B0%E2%B5%8F%E2%B5%89%E2%B5%A2%E2%B4%B0).jpg), Petar Milošević, CC BY-SA 4.0
+- [Arch Design - Medersa Bou Inania - Fez City.jpg](https://commons.wikimedia.org/wiki/File:Arch_Design_-_Medersa_Bou_Inania_-_Fez_City.jpg), Ayman.mesa25, CC BY-SA 4.0
+- [Interior Mosque - Medersa Bou Inania - Fez City.jpg](https://commons.wikimedia.org/wiki/File:Interior_Mosque_-_Medersa_Bou_Inania_-_Fez_City.jpg), Ayman.mesa25, CC BY-SA 4.0
+- [Sky view from the Medersa Bou Inania - Fez City.jpg](https://commons.wikimedia.org/wiki/File:Sky_view_from_the_Medersa_Bou_Inania_-_Fez_City.jpg), Ayman.mesa25, CC BY-SA 4.0
+- [Front Facade of Medersa Bou Inania Fez City.jpg](https://commons.wikimedia.org/wiki/File:Front_Facade_of_Medersa_Bou_Inania_Fez_City.jpg), Ayman.mesa25, CC BY-SA 4.0
+- ["Ein Juwel islamischer Architektur". 01.jpg](https://commons.wikimedia.org/wiki/File:%22Ein_Juwel_islamischer_Architektur%22._01.jpg), Holger Uwe Schmitt, CC BY-SA 4.0
+- ["Ein Juwel islamischer Architektur". 06.jpg](https://commons.wikimedia.org/wiki/File:%22Ein_Juwel_islamischer_Architektur%22._06.jpg), Holger Uwe Schmitt, CC BY-SA 4.0
+- ["Ein Juwel islamischer Architektur". 11.jpg](https://commons.wikimedia.org/wiki/File:%22Ein_Juwel_islamischer_Architektur%22._11.jpg), Holger Uwe Schmitt, CC BY-SA 4.0
+- [Al-attarine calligraphy DSCF1463.jpg](https://commons.wikimedia.org/wiki/File:Al-attarine_calligraphy_DSCF1463.jpg), Robert Prazeres, CC BY-SA 4.0
+- [Al-Attarine Madrasa (8753523807).jpg](https://commons.wikimedia.org/wiki/File:Al-Attarine_Madrasa_(8753523807).jpg), just_a_cheeseburger, CC BY 2.0
+- [Al-Attarine Madrasa (8753633053).jpg](https://commons.wikimedia.org/wiki/File:Al-Attarine_Madrasa_(8753633053).jpg), just_a_cheeseburger, CC BY 2.0
+- [Al-Attarine Madrasa (8754799086).jpg](https://commons.wikimedia.org/wiki/File:Al-Attarine_Madrasa_(8754799086).jpg), just_a_cheeseburger, CC BY 2.0
+- [Al-Attarine Madrasa DSCF3535 (R Prazeres).jpg](https://commons.wikimedia.org/wiki/File:Al-Attarine_Madrasa_DSCF3535_(R_Prazeres).jpg), Robert Prazeres, CC BY-SA 4.0
+- [Al-Attarine Madrasa DSCF3577 (R Prazeres).jpg](https://commons.wikimedia.org/wiki/File:Al-Attarine_Madrasa_DSCF3577_(R_Prazeres).jpg), Robert Prazeres, CC BY-SA 4.0
+- [Al-Attarine Madrasa DSCF3671 (R Prazeres).jpg](https://commons.wikimedia.org/wiki/File:Al-Attarine_Madrasa_DSCF3671_(R_Prazeres).jpg), Robert Prazeres, CC BY-SA 4.0
+- [Arabic , Amazigh and French in the heart of the Medina of Fez.jpg](https://commons.wikimedia.org/wiki/File:Arabic_,_Amazigh_and_French_in_the_heart_of_the_Medina_of_Fez.jpg), Saida Maknoun, CC BY-SA 4.0
+- [Fez (36080615073).jpg](https://commons.wikimedia.org/wiki/File:Fez_(36080615073).jpg), Rodrigo Silva, CC BY 2.0
+- [Fez (36492428310).jpg](https://commons.wikimedia.org/wiki/File:Fez_(36492428310).jpg), Rodrigo Silva, CC BY 2.0
+- [Fez (36718175452).jpg](https://commons.wikimedia.org/wiki/File:Fez_(36718175452).jpg), Rodrigo Silva, CC BY 2.0
+- [Fez (54237913672).jpg](https://commons.wikimedia.org/wiki/File:Fez_(54237913672).jpg), Jorge Franganillo, CC BY 2.0
+- [Fez (54250258264).jpg](https://commons.wikimedia.org/wiki/File:Fez_(54250258264).jpg), Jorge Franganillo, CC BY 2.0
+- [Fez-P1050559.JPG](https://commons.wikimedia.org/wiki/File:Fez-P1050559.JPG), This file is a work by El Pantera. Please, credit this: El Pantera
+ I would appr, CC BY-SA 4.0
+- [Old woman at the suq (48345817077).jpg](https://commons.wikimedia.org/wiki/File:Old_woman_at_the_suq_(48345817077).jpg), Paolo Gamba from Paris, France, CC BY 2.0
+- [R'habet Zbib, Fes, Morocco - panoramio.jpg](https://commons.wikimedia.org/wiki/File:R%27habet_Zbib,_Fes,_Morocco_-_panoramio.jpg), Andrzej Szkopiński, CC BY 3.0
+- [Talaa seghira.jpg](https://commons.wikimedia.org/wiki/File:Talaa_seghira.jpg), Momed.salhi, CC BY-SA 4.0
+- [Bab Bou Jeloud Frame Minaret Fes Nov25 A7CR 09127-8 HDR3.jpg](https://commons.wikimedia.org/wiki/File:Bab_Bou_Jeloud_Frame_Minaret_Fes_Nov25_A7CR_09127-8_HDR3.jpg), This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but p, CC BY-SA 4.0
+- [Bab Bou Jeloud (Fes, Marocco).jpg](https://commons.wikimedia.org/wiki/File:Bab_Bou_Jeloud_(Fes,_Marocco).jpg), Petar Milošević, CC BY-SA 4.0
+- [Bab Bou Jeloud-Fez.jpg](https://commons.wikimedia.org/wiki/File:Bab_Bou_Jeloud-Fez.jpg), Yair Haklai, CC BY-SA 4.0
+- [Bab Bou Jeloud-Fez-3.jpg](https://commons.wikimedia.org/wiki/File:Bab_Bou_Jeloud-Fez-3.jpg), Yair Haklai, CC BY-SA 4.0
+- [Bab Bou Jeloud(js)1.jpg](https://commons.wikimedia.org/wiki/File:Bab_Bou_Jeloud(js)1.jpg), Jerzystrzelecki, CC BY 3.0
+- [Bab Bou Jeloud-Fez-2.jpg](https://commons.wikimedia.org/wiki/File:Bab_Bou_Jeloud-Fez-2.jpg), Yair Haklai, CC BY-SA 4.0
+- [Fez Bab Bou Jeloud (54252643270).jpg](https://commons.wikimedia.org/wiki/File:Fez_Bab_Bou_Jeloud_(54252643270).jpg), Jorge Franganillo, CC BY 2.0
+- [Fez Bab Bou Jeloud (54241860404).jpg](https://commons.wikimedia.org/wiki/File:Fez_Bab_Bou_Jeloud_(54241860404).jpg), Jorge Franganillo, CC BY 2.0
+- [Bab Bou Jeloud 4.jpg](https://commons.wikimedia.org/wiki/File:Bab_Bou_Jeloud_4.jpg), Marokistorique, CC0
+- [Bab in Fez (4696542243).jpg](https://commons.wikimedia.org/wiki/File:Bab_in_Fez_(4696542243).jpg), krebsmaus07, CC BY 2.0
+- ["Eine Touristenattraktion trotz des starken Geruchs". 01.jpg](https://commons.wikimedia.org/wiki/File:%22Eine_Touristenattraktion_trotz_des_starken_Geruchs%22._01.jpg), Holger Uwe Schmitt, CC BY-SA 4.0
+- ["Eine Touristenattraktion trotz des starken Geruchs". 05.jpg](https://commons.wikimedia.org/wiki/File:%22Eine_Touristenattraktion_trotz_des_starken_Geruchs%22._05.jpg), Holger Uwe Schmitt, CC BY-SA 4.0
+- ["Eine Touristenattraktion trotz des starken Geruchs". 09.jpg](https://commons.wikimedia.org/wiki/File:%22Eine_Touristenattraktion_trotz_des_starken_Geruchs%22._09.jpg), Holger Uwe Schmitt, CC BY-SA 4.0
+- [Belts at the Tannerie Chouara - Morocco.jpg](https://commons.wikimedia.org/wiki/File:Belts_at_the_Tannerie_Chouara_-_Morocco.jpg), Mustang Joe, CC0
+- [Chouara Tannery - 156 - Marokko Handybilder 2018 - Fes (41497450044).jpg](https://commons.wikimedia.org/wiki/File:Chouara_Tannery_-_156_-_Marokko_Handybilder_2018_-_Fes_(41497450044).jpg), Uwe Brodrecht, CC BY-SA 2.0
+- [Conceria 2 (6116939815).jpg](https://commons.wikimedia.org/wiki/File:Conceria_2_(6116939815).jpg), ale, CC BY 2.0
+- [Drinking in tannery.jpg](https://commons.wikimedia.org/wiki/File:Drinking_in_tannery.jpg), Csakeba, CC BY-SA 4.0
+- [El Keddane, Fes, Morocco - panoramio (4).jpg](https://commons.wikimedia.org/wiki/File:El_Keddane,_Fes,_Morocco_-_panoramio_(4).jpg), Ben Bender, CC BY-SA 3.0
+- [El Keddane, Fes, Morocco - panoramio (9).jpg](https://commons.wikimedia.org/wiki/File:El_Keddane,_Fes,_Morocco_-_panoramio_(9).jpg), Ben Bender, CC BY-SA 3.0
+- [Fes - concerie2.jpg](https://commons.wikimedia.org/wiki/File:Fes_-_concerie2.jpg), Adert, CC BY-SA 4.0
+- ["Eines der wenigen erhaltenen Gebäude seiner Art". 01.jpg](https://commons.wikimedia.org/wiki/File:%22Eines_der_wenigen_erhaltenen_Geb%C3%A4ude_seiner_Art%22._01.jpg), Holger Uwe Schmitt, CC BY-SA 4.0
+- [152 - Marokko Handybilder 2018 - Fes (41497420824).jpg](https://commons.wikimedia.org/wiki/File:152_-_Marokko_Handybilder_2018_-_Fes_(41497420824).jpg), Uwe Brodrecht, CC BY-SA 2.0
+- [Dar Tazi, Fes, Morocco - panoramio (2).jpg](https://commons.wikimedia.org/wiki/File:Dar_Tazi,_Fes,_Morocco_-_panoramio_(2).jpg), Ben Bender, CC BY-SA 3.0
+- [Fes (5364113223).jpg](https://commons.wikimedia.org/wiki/File:Fes_(5364113223).jpg), Michal Osmenda from Brussels, Belgium, CC BY-SA 2.0
+- [Fes (5364757172).jpg](https://commons.wikimedia.org/wiki/File:Fes_(5364757172).jpg), Michal Osmenda from Brussels, Belgium, CC BY-SA 2.0
+- [Fes Caravanserai(js).jpg](https://commons.wikimedia.org/wiki/File:Fes_Caravanserai(js).jpg), Jerzystrzelecki, CC BY 3.0
+- [FesNejjarineMuseumWood.jpg](https://commons.wikimedia.org/wiki/File:FesNejjarineMuseumWood.jpg), Elgaard, CC BY-SA 4.0
+- [Fez (36492427870).jpg](https://commons.wikimedia.org/wiki/File:Fez_(36492427870).jpg), Rodrigo Silva, CC BY 2.0
+- [Fondouk el-Nejjarine (Old name- Fes (5364129707)).jpg](https://commons.wikimedia.org/wiki/File:Fondouk_el-Nejjarine_(Old_name-_Fes_(5364129707)).jpg), Michal Osmenda from Brussels, Belgium, CC BY-SA 2.0
+- [Fondouk nejjarine DSCF4296.jpg](https://commons.wikimedia.org/wiki/File:Fondouk_nejjarine_DSCF4296.jpg), Robert Prazeres, CC BY-SA 4.0
+- [TROTTER(1881) p165 TOMB OF SULTAN NEAR FEZ.jpg](https://commons.wikimedia.org/wiki/File:TROTTER(1881)_p165_TOMB_OF_SULTAN_NEAR_FEZ.jpg), unknown author, Public domain
+- [An Autumn landscape (50072560967).jpg](https://commons.wikimedia.org/wiki/File:An_Autumn_landscape_(50072560967).jpg), Pedro from Maia (Porto), Portugal, CC BY 2.0
+- [Borj chamali of fes.jpg](https://commons.wikimedia.org/wiki/File:Borj_chamali_of_fes.jpg), Momed.salhi, CC BY-SA 4.0
+- [Borj nord.jpg](https://commons.wikimedia.org/wiki/File:Borj_nord.jpg), Momed.salhi, CC BY-SA 4.0
+- [Fes el Bali YAC 2017 - 2.jpg](https://commons.wikimedia.org/wiki/File:Fes_el_Bali_YAC_2017_-_2.jpg), Alina Chan, CC BY-SA 4.0
+- [Fes-Morocco 69.jpg](https://commons.wikimedia.org/wiki/File:Fes-Morocco_69.jpg), Werner100359, CC BY-SA 4.0
+- [Fes-Morocco 78.jpg](https://commons.wikimedia.org/wiki/File:Fes-Morocco_78.jpg), Werner100359, CC BY-SA 4.0
+- [Marinid tombs 1.jpg](https://commons.wikimedia.org/wiki/File:Marinid_tombs_1.jpg), Abdul muhib, CC BY 3.0
+- [Marinid Tombs in April 2016 2.jpg](https://commons.wikimedia.org/wiki/File:Marinid_Tombs_in_April_2016_2.jpg), Mx. Granger, CC0
+- [Marinid tombs.jpg](https://commons.wikimedia.org/wiki/File:Marinid_tombs.jpg), Radosław Botev, Attribution
+- [A Minaret in Fez.jpg](https://commons.wikimedia.org/wiki/File:A_Minaret_in_Fez.jpg), Noor Dar, CC BY-SA 3.0
+- [Entrance to souk attarine.jpg](https://commons.wikimedia.org/wiki/File:Entrance_to_souk_attarine.jpg), Robert Prazeres, CC BY-SA 4.0
+- [Fes (5364087569).jpg](https://commons.wikimedia.org/wiki/File:Fes_(5364087569).jpg), Michal Osmenda from Brussels, Belgium, CC BY-SA 2.0
+- [Fes 27. listopada 2024.jpg](https://commons.wikimedia.org/wiki/File:Fes_27._listopada_2024.jpg), August Dominus, CC0
+- [Fez (4735539286).jpg](https://commons.wikimedia.org/wiki/File:Fez_(4735539286).jpg), Matteo Martinello from Milan, Italy, CC BY 2.0
+- [Fez Rue Talaa Kebira (54239050923).jpg](https://commons.wikimedia.org/wiki/File:Fez_Rue_Talaa_Kebira_(54239050923).jpg), Jorge Franganillo, CC BY 2.0
+- [Fez Rue Talaa Kebira (54240271308).jpg](https://commons.wikimedia.org/wiki/File:Fez_Rue_Talaa_Kebira_(54240271308).jpg), Jorge Franganillo, CC BY 2.0
+- [Fez Rue Talaa Kebira (54251994366).jpg](https://commons.wikimedia.org/wiki/File:Fez_Rue_Talaa_Kebira_(54251994366).jpg), Jorge Franganillo, CC BY 2.0
+- [Fez Talaa.jpg](https://commons.wikimedia.org/wiki/File:Fez_Talaa.jpg), Hakim-agh, CC BY-SA 4.0
+- [Fez-P1050477.JPG](https://commons.wikimedia.org/wiki/File:Fez-P1050477.JPG), This file is a work by El Pantera. Please, credit this: El Pantera
+ I would appr, CC BY-SA 4.0
+- ["Der älteste ummauerte Teil von Fes". 01.jpg](https://commons.wikimedia.org/wiki/File:%22Der_%C3%A4lteste_ummauerte_Teil_von_Fes%22._01.jpg), Holger Uwe Schmitt, CC BY-SA 4.0
+- ["Der älteste ummauerte Teil von Fes". 05.jpg](https://commons.wikimedia.org/wiki/File:%22Der_%C3%A4lteste_ummauerte_Teil_von_Fes%22._05.jpg), Holger Uwe Schmitt, CC BY-SA 4.0
+- ["Der älteste ummauerte Teil von Fes". 09.jpg](https://commons.wikimedia.org/wiki/File:%22Der_%C3%A4lteste_ummauerte_Teil_von_Fes%22._09.jpg), Holger Uwe Schmitt, CC BY-SA 4.0
+- ["Historisches Erbe der jüdischen Gemeinde in Fes". 01.jpg](https://commons.wikimedia.org/wiki/File:%22Historisches_Erbe_der_j%C3%BCdischen_Gemeinde_in_Fes%22._01.jpg), Holger Uwe Schmitt, CC BY-SA 4.0
+- [2018-12-27 12-28-20 IMG 7912 (32038369697).jpg](https://commons.wikimedia.org/wiki/File:2018-12-27_12-28-20_IMG_7912_(32038369697).jpg), Max Dawncat from Russia, CC BY 2.0
+- [29624-Fez (48804526268).jpg](https://commons.wikimedia.org/wiki/File:29624-Fez_(48804526268).jpg), xiquinhosilva from Cacau, CC BY 2.0
+- [Bab Boujeloud, Fes, Marokko.JPG](https://commons.wikimedia.org/wiki/File:Bab_Boujeloud,_Fes,_Marokko.JPG), Feldstein, CC BY-SA 4.0
+- [Bab Boujloud 6.jpg](https://commons.wikimedia.org/wiki/File:Bab_Boujloud_6.jpg), Hananeboukili, CC BY-SA 4.0
+- [Bab ftouh cemetery and bab el-hamra cemetery DSCF1618.jpg](https://commons.wikimedia.org/wiki/File:Bab_ftouh_cemetery_and_bab_el-hamra_cemetery_DSCF1618.jpg), Robert Prazeres, CC BY-SA 4.0
+- [Bab mahrouk cemetery seen from borj sud DSCF2478.jpg](https://commons.wikimedia.org/wiki/File:Bab_mahrouk_cemetery_seen_from_borj_sud_DSCF2478.jpg), Robert Prazeres, CC BY-SA 4.0
+
+## White stork
+
+- [Ciconia ciconia in flight (Germany,Eppelheim).jpg](https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_in_flight_(Germany,Eppelheim).jpg), Thorsten Denhard, CC BY-SA 3.0
+- [Ciconia ciconia Marquenterre 20260714 n02.jpg](https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_Marquenterre_20260714_n02.jpg), Marie-Lan Taÿ Pamart, CC BY 4.0
+- [Ciconia ciconia Marquenterre 20260714 n03.jpg](https://commons.wikimedia.org/wiki/File:Ciconia_ciconia_Marquenterre_20260714_n03.jpg), Marie-Lan Taÿ Pamart, CC BY 4.0
+- [White stork (Ciconia ciconia) in flight, Ponte de Sor, Portugal julesvernex2.jpg](https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_in_flight,_Ponte_de_Sor,_Portugal_julesvernex2.jpg), Jules Verne Times Two, CC BY-SA 4.0
+- [White stork (Ciconia ciconia) in flight, Idanha-a-Nova, Portugal julesvernex2.jpg](https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_in_flight,_Idanha-a-Nova,_Portugal_julesvernex2.jpg), Jules Verne Times Two, CC BY-SA 4.0
+- [Cigogne blanche - tête (Ciconia ciconia) (1).jpg](https://commons.wikimedia.org/wiki/File:Cigogne_blanche_-_t%C3%AAte_(Ciconia_ciconia)_(1).jpg), Gzen92, CC BY-SA 4.0
+- [White stork (Ciconia ciconia) in flight with transmitter.jpg](https://commons.wikimedia.org/wiki/File:White_stork_(Ciconia_ciconia)_in_flight_with_transmitter.jpg), Charles J. Sharp, CC BY-SA 4.0

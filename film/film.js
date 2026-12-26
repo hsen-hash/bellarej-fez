@@ -1,0 +1,25 @@
+// frames for the demo film. node film.js shot WxH outdir [every nth frame only]
+const { chromium } = require('playwright'), fs = require('fs'); const [, , shot, size, out, nth = 1] = process.argv, [w, h] = size.split('x').map(Number), D = `${out}/${shot}`; fs.mkdirSync(D, { recursive: true });
+const orbit = "window.orb=(a,e,r,dy=0)=>{fez.view=(w,l,P)=>{const s=Math.sin,c=Math.cos,A=P.yaw+a;w.set(P.p.x+s(A)*c(e)*r,P.p.y+s(e)*r+dy,P.p.z+c(A)*c(e)*r);l.set(P.p.x,P.p.y+dy*.5,P.p.z);fez.V=1};fez.snap()};window.ez=(t)=>{t=Math.max(0,Math.min(1,t));return t*t*(3-2*t)};";
+const cat = (id, u) => `fez.goTo('${id}');${u || ''}for(let i=0;i<25;i++)fez.step(.04);`;
+const look = (id, H, a0, a1, r, y0, y1, ty) => [`fez.hour(${H},true);${orbit}${cat(id)}`, `i=>{const o=fez.inn['${id}'],g=fez.C.p.y,k=i/30,a=${a0}+(${a1 - a0})*k;fez.catView=(w,l)=>{w.set(o.x+Math.sin(a)*${r},g+${y0}+(${y1 - y0})*k,o.z+Math.cos(a)*${r});l.set(o.x,g+${ty},o.z)};fez.snap()}`];
+const S = {
+ // the question: a stork against the low sun
+ q: [125, `fez.hour(2,true);${orbit}for(const i of [0,1])fez.find(i);fez.over('rcif');fez.P.yaw=1.45;fez.P.p.y+=14;for(let i=0;i<240;i++)fez.step(1/30);fez.P.flap=1`, "i=>{fez.I.y=.1;if(i===50)fez.P.flap=1;const k=ez(i/140);orb(3.5-1.0*k,.02+.13*k,3.3-.6*k)}"],
+ // across the roofs and down towards the Bou Inania
+ f: [110, `fez.hour(2,true);${orbit}{const [x,z]=fez.at().inania;fez.over('inania');fez.P.p.set(x+330,fez.G(x,z)+88,z-130);fez.P.yaw=Math.atan2(330,-130);fez.P.v=24;for(let i=0;i<10;i++)fez.step(1/30)}`, "i=>{const [x,z]=fez.at().inania,P=fez.P,d=Math.atan2(P.p.x-x,P.p.z-z)-P.yaw;fez.I.x=Math.max(-.5,Math.min(.5,-Math.atan2(Math.sin(d),Math.cos(d))*1.5));fez.I.down=i>14&&i<78;fez.I.y=i>=78?.4:0}"],
+ // the blue gate, then the lanes
+ h: [80, `fez.hour(2,true);fez.over('boujloud');fez.swap('cat');{const [x,z]=fez.at().boujloud,W=fez.W;W.place(fez.C.p,x-13,z+8,-1.03);W.cam=-1.03;for(let i=0;i<25;i++)fez.step(.04)}`, "i=>{fez.I.keys.KeyW=true;const [x,z]=fez.at().boujloud,p=fez.C.p;fez.W.cam=Math.atan2(-(x+6-p.x),-(z-3.6-p.z))}"],
+ l: [80, `fez.hour(2,true);fez.stroll();{const G=fez.guide,[x,z]=G.on(60),[a,b]=G.on(66);const y=Math.atan2(-(a-x),-(b-z));fez.W.place(fez.C.p,x,z,y,fez.G(x,z)+1);for(let i=0;i<25;i++)fez.step(.04)}`, "i=>{fez.I.keys.KeyW=fez.I.keys.ShiftLeft=true;const G=fez.guide,p=fez.C.p,s=G.along(p.x,p.z)[0],[a,b]=G.on(s+4);fez.W.cam=Math.atan2(-(a-p.x),-(b-p.z))}"],
+ // the star in the court
+ i: [125, `fez.hour(1,true);${orbit}fez.goTo('inania');fez.read.clear();fez.read.add('inania1');{const q=fez.guide.all.find(v=>v.t.id==='inania2'),p=fez.C.p,a=Math.atan2(p.x-q.x,p.z-q.z);window.Q=q;const d=6.4;fez.W.place(fez.C.p,q.x+Math.sin(a)*d,q.z+Math.cos(a)*d,a,q.y+1);fez.W.cam=a;for(let i=0;i<25;i++)fez.step(.04)}`, "i=>{const q=window.Q,p=fez.C.p,d=Math.hypot(q.x-p.x,q.z-p.z);fez.I.keys.KeyW=d>.75;fez.W.cam=Math.atan2(-(q.x-p.x),-(q.z-p.z));fez.I.keys.ShiftLeft=false}"],
+ // the answer: up through the carved court
+ u: [120, `fez.hour(1,true);${orbit}${cat('inania')}`, "i=>{const o=fez.inn.inania,g=fez.inn.inania.y,k=ez(i/130),a=.7+.9*k;fez.catView=(w,l)=>{w.set(o.x+Math.sin(a)*4.6,g+.7+6.2*k,o.z+Math.cos(a)*4.6);l.set(o.x-Math.sin(a)*3,g+3.2+1.2*k,o.z-Math.cos(a)*3)};fez.snap()}"],
+ // five more questions
+ m1: [36, ...look('chouara', 0, .4, .55, 9, 3.2, 3.6, .2)], m2: [36, ...look('merinids', 2, 2.5, 2.7, 15, 2.2, 2.4, 4)], m3: [36, `fez.hour(0,true);${orbit}fez.over('borjnord')`, "i=>{const o=fez.inn.borjnord,a=.6+i*.006;fez.view=(w,l)=>{w.set(o.x+Math.sin(a)*75,o.y+42,o.z+Math.cos(a)*75);l.set(o.x,o.y+2,o.z)};fez.snap()}"], m4: [36, ...look('qarawiyyin', 1, 1.4, 1.5, 15, 1.4, 1.7, 2.6)], m5: [36, ...look('nejjarine', 1, .9, 1.05, 4.2, 1.2, 1.6, 3.6)],
+ // the flock at night
+ d: [140, `fez.over('idriss');for(let i=0;i<8;i++)fez.find(i);for(let i=0;i<34;i++)fez.step(.12);fez.hour(3,true);${orbit}fez.over('idriss');fez.P.p.y-=8;for(let i=0;i<14;i++)fez.step(.05)`, "i=>{fez.I.x=i<80?.16:-.2;fez.I.y=i<50?-.05:.14}"],
+}[shot];
+(async () => { const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); const p = await b.newPage({ viewport: { width: w, height: h } }); p.on('pageerror', (e) => console.log(shot, String(e).slice(0, 300))); await p.goto('http://localhost:8123/#capture'); await p.waitForFunction(() => !document.getElementById('go').disabled, null, { timeout: 90000 }); await p.evaluate(`fez.start();fez.dry=true;${S[1]};fez.dry=false`); const t = Date.now(); let c = 0;
+for (let i = 0; i < S[0]; i++) { const take = i % nth === 0 || i === S[0] - 1; const u = await p.evaluate(`(()=>{fez.dry=${!take};(${S[2]})(${i});fez.step(1/30);return ${take}?document.getElementById('view').toDataURL('image/jpeg',.94):0})()`); if (u) { c++; fs.writeFileSync(`${D}/${String(i).padStart(4, '0')}.jpg`, Buffer.from(u.slice(23), 'base64')); } }
+console.log(shot, 'ms/frame', Math.round((Date.now() - t) / c)); await b.close(); })().catch((e) => { console.log(shot, String(e).slice(0, 400)); process.exit(1); });

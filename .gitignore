@@ -1,0 +1,9 @@
+work/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+data/ov/
+data/dem/
+data/*.npz
+data/*_raw.jpg

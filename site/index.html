@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bellarej over Fez</title>
+<meta name="claude:search" content="A 3D flight game in the browser over the medina of Fez, Morocco. You glide as a white stork over real alleys, walls and hills, or walk the lanes and rooftops as a cat, step inside sixteen places such as al-Qarawiyyin and the Bou Inania, and read 44 stories where they happened. Morning to night light, in English, French and Arabic.">
+<meta name="description" content="Glide over the medina of Fez as a white stork. Real alleys, walls and hills in 3D, in your browser.">
+<meta property="og:url" content="https://bellarej.app/">
+<meta property="og:title" content="Bellarej over Fez"><meta property="og:description" content="Glide over the medina of Fez as a white stork. Real alleys, walls and hills in 3D, in your browser.">
+<meta property="og:type" content="website"><meta property="og:image" content="https://bellarej.app/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A white stork gliding over the rooftops and green-tiled mosques of Fez.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Bellarej over Fez"><meta name="twitter:description" content="Glide over the medina of Fez as a white stork."><meta name="twitter:image" content="https://bellarej.app/og.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#1d4fa3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 20 20'%3E%3Cpath fill='%231d4fa3' d='M-6-6H6V6H-6z'/%3E%3Cpath fill='%231d4fa3' transform='rotate(45)' d='M-6-6H6V6H-6z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600&family=Readex+Pro:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="3D view of Fez"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<header id="bar" hidden>
+  <button id="star" aria-label="Places found"><svg viewBox="-50 -50 100 100" aria-hidden="true"></svg><span></span></button>
+  <nav><button id="places" aria-expanded="false"></button><button id="hour"></button><button id="sound" aria-pressed="false"></button><button id="lang"></button><button id="swap"></button></nav>
+</header>
+<div id="menu" hidden><div id="plan" role="group"></div><p id="osm">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · <a href="https://overturemaps.org" target="_blank" rel="noopener">Overture Maps</a></p><button id="walk"></button><button id="book"></button><div id="list"></div></div>
+<div id="next" hidden><i></i><span></span></div>
+<div id="card" role="status" hidden></div>
+<p id="hint" role="status" hidden></p>
+<button id="act" hidden></button>
+<button id="about" hidden></button>
+<main id="cover"><div><p class="ar" lang="ar" dir="rtl">بلارج</p><h1>Bellarej over Fez</h1><p id="sub">Fly over the medina of Fez as a stork</p><p id="lead">Find eight places and eight storks will fly with you.</p><button id="go" disabled><svg viewBox="-50 -50 100 100" aria-hidden="true"></svg><span>Building the medina</span></button></div></main>
+<dialog id="box"><div></div></dialog>
+<script type="module" src="main.js"></script>
+</body>
+</html>
